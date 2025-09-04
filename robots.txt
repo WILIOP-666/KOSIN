@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /owner/
+Disallow: /config/
+Disallow: /models/
+Disallow: /controllers/
+Disallow: /lib/
+
+Sitemap: http://kosinaja.com/sitemap.xml
